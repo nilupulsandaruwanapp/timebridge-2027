@@ -3,147 +3,900 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#080d20">
+<meta name="theme-color" content="#070a18">
 <title>TIMEBRIDGE 2027 — One Wish. One Memory. One Future.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Sans+Sinhala:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#070b19;--panel:rgba(16,24,48,.78);--line:rgba(224,195,120,.22);--gold:#e8c878;--gold2:#fff0bd;--blue:#9ccaff;--muted:#a6b0c8;--text:#f7f5ef;--shadow:0 20px 70px #0008}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 50% -10%,#27335c 0,#101936 28%,#080d20 62%,#050711 100%);color:var(--text);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;overflow-x:hidden}button,input,textarea,select{font:inherit}button{cursor:pointer}.stars,.stars:before,.stars:after{position:fixed;inset:0;pointer-events:none;content:"";background-image:radial-gradient(2px 2px at 20px 30px,#fff9 50%,transparent 100%),radial-gradient(1px 1px at 90px 80px,#e8c878aa 50%,transparent 100%),radial-gradient(1px 1px at 150px 180px,#fff8 50%,transparent 100%);background-size:220px 220px;opacity:.35;animation:drift 80s linear infinite}.stars:before{content:"";transform:translate(80px,50px);opacity:.5}.stars:after{content:"";transform:translate(-60px,90px);opacity:.3}@keyframes drift{to{transform:translateY(-220px)}}.wrap{width:min(1120px,calc(100% - 30px));margin:auto;position:relative;z-index:1}.top{display:flex;align-items:center;justify-content:space-between;padding:18px 0;gap:12px}.brand{font-weight:850;letter-spacing:.19em;color:var(--gold2);font-size:14px}.brand span{color:#fff}.top-actions{display:flex;gap:8px;flex-wrap:wrap}.btn{border:1px solid var(--line);color:var(--gold2);background:linear-gradient(135deg,#263354aa,#111a34dd);padding:11px 16px;border-radius:12px;transition:.2s;box-shadow:0 5px 22px #0003}.btn:hover{transform:translateY(-2px);border-color:#e8c87888;background:#293657}.btn.primary{background:linear-gradient(135deg,#f0d58c,#b88a3a);color:#161421;border:0;font-weight:800}.btn.ghost{background:#10182b99}.btn.small{padding:8px 11px;font-size:12px}.hero{text-align:center;padding:48px 0 30px}.eyebrow{color:var(--blue);font-size:11px;letter-spacing:.32em;text-transform:uppercase}.hero h1{font-size:clamp(44px,9vw,100px);letter-spacing:.09em;line-height:1;margin:18px 0 10px;background:linear-gradient(110deg,#fff8d9 10%,#d8ad55 45%,#fff4c6 65%,#a9c9f0 95%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:0 12px 50px #d7ad5540}.tagline{color:#c7d1e6;letter-spacing:.12em;font-size:clamp(11px,2vw,15px)}.portal{width:min(390px,75vw);aspect-ratio:1;margin:35px auto 25px;position:relative;display:grid;place-items:center}.portal:before,.portal:after{content:"";position:absolute;border-radius:50%;inset:4%;border:1px solid #e8c87888;box-shadow:0 0 25px #e8c87833,inset 0 0 25px #e8c87822;animation:spin 18s linear infinite}.portal:after{inset:12%;border:2px solid #9ccaff66;transform:rotateX(65deg);animation:spin 13s linear infinite reverse}.portal-core{width:68%;height:68%;border-radius:50%;background:radial-gradient(circle at 50% 55%,#e8c87855,#34517b55 35%,#10162c 68%,#080d20 72%);box-shadow:0 0 60px #e8c87833,inset 0 0 45px #9ccaff33;display:grid;place-items:center;animation:pulse 4s ease-in-out infinite}.portal-core span{font-size:clamp(28px,6vw,54px);color:var(--gold2);text-shadow:0 0 25px #e8c878}.orbit{position:absolute;inset:-5%;border:1px dashed #9ccaff44;border-radius:50%;transform:rotateX(70deg);animation:spin 30s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{filter:brightness(1.3);transform:scale(1.035)}}.hero p{max-width:610px;margin:0 auto 22px;color:#b6c0d5;line-height:1.7}.section{margin:28px 0;background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:clamp(17px,3vw,28px);box-shadow:var(--shadow);backdrop-filter:blur(16px)}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}.section h2{font-size:20px;margin:0;color:var(--gold2)}.sub{font-size:12px;color:var(--muted);line-height:1.6}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#c6d0e4}.field input,.field textarea,.field select{width:100%;background:#080f23;border:1px solid #52608066;border-radius:11px;padding:12px;color:#fff;outline:none}.field textarea{min-height:95px;resize:vertical}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--gold)}.hint{font-size:11px;color:#8f9bb7}.photo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;margin-top:10px}.photo{height:100px;border:1px dashed #7f8cab66;border-radius:12px;overflow:hidden;position:relative;background:#0a1229;display:grid;place-items:center;color:#9eabc6;font-size:11px}.photo img{width:100%;height:100%;object-fit:cover}.photo button{position:absolute;right:5px;top:5px;border:0;background:#000b;color:white;border-radius:50%;width:24px;height:24px}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.record-status{font-size:12px;color:var(--muted)}.switch{display:flex;gap:9px;align-items:center;color:#c5cee0;font-size:13px}.switch input{accent-color:#d7b365;width:17px;height:17px}.preview-shell{background:radial-gradient(ellipse at center,#263a61 0,#101a36 42%,#070b19 80%);border-radius:18px;min-height:430px;overflow:hidden;position:relative;border:1px solid #e8c87844}.preview-screen{min-height:430px;padding:28px 20px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;position:relative}.preview-screen h2{font-size:clamp(30px,6vw,58px);color:var(--gold2);margin:10px 0;text-shadow:0 0 30px #e8c87855}.preview-screen p{max-width:650px;color:#e2e7f4;line-height:1.7;white-space:pre-wrap}.preview-screen .pname{font-size:clamp(15px,3vw,22px);color:var(--blue);letter-spacing:.14em}.preview-photo{max-width:min(420px,80%);max-height:210px;object-fit:cover;border-radius:14px;border:1px solid #e8c87888;box-shadow:0 12px 50px #0008;margin:12px}.progress{display:flex;gap:6px;justify-content:center;margin:16px}.dot{width:7px;height:7px;border-radius:50%;background:#53617e}.dot.active{background:var(--gold);box-shadow:0 0 10px var(--gold)}.preview-controls{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;padding:0 15px 18px}.poster{width:100%;max-width:520px;aspect-ratio:4/5;margin:auto;background:radial-gradient(circle at 50% 35%,#293c68,#090e20 68%);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:35px;border:1px solid #d8b66a66}.poster h2{font-size:44px;color:#f7dda0;margin:10px}.poster p{color:#e7e8ee;line-height:1.6}.footer{padding:26px 0 34px;text-align:center;color:#71809e;font-size:10px;letter-spacing:.06em}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);background:#f0d58c;color:#101426;padding:12px 18px;border-radius:12px;font-weight:700;font-size:13px;opacity:0;pointer-events:none;transition:.25s;z-index:9;max-width:90%;text-align:center}.toast.show{opacity:1;transform:translate(-50%,0)}.hidden{display:none!important}.modal{position:fixed;inset:0;background:#02040bd9;z-index:10;display:grid;place-items:center;padding:15px}.modal-card{width:min(500px,100%);background:#111a32;border:1px solid var(--line);border-radius:20px;padding:22px}.modal-card h3{color:var(--gold2);margin-top:0}.modal-card p{color:#c1cbe0;line-height:1.6;font-size:13px}@media(max-width:650px){.grid{grid-template-columns:1fr}.hero{padding-top:32px}.top{align-items:flex-start}.top-actions .btn{padding:8px 10px;font-size:11px}.section{border-radius:17px}.preview-shell,.preview-screen{min-height:390px}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+:root{
+  --bg:#060915;
+  --panel:rgba(15,23,48,.74);
+  --panel-strong:rgba(11,17,37,.9);
+  --line:rgba(244,214,142,.24);
+  --accent:#f3cf7a;
+  --accent-2:#6be6ff;
+  --accent-3:#ff7eb6;
+  --muted:#aeb9d3;
+  --text:#f8f6f0;
+  --radius:24px;
+  --shadow:0 24px 80px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);
+  --font-display:"Cormorant Garamond",Georgia,serif;
+  --font-ui:"Plus Jakarta Sans","Noto Sans Sinhala","Noto Sans Tamil",system-ui,sans-serif;
+}
+[data-theme="blue"]{--accent:#6be6ff;--accent-2:#9ba8ff;--accent-3:#5cf2c7;--line:rgba(107,230,255,.26)}
+[data-theme="rose"]{--accent:#ff8ec4;--accent-2:#ffd08a;--accent-3:#b48cff;--line:rgba(255,142,196,.26)}
+[data-theme="aurora"]{--accent:#64f3c5;--accent-2:#76b6ff;--accent-3:#f5d576;--line:rgba(100,243,197,.26)}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:var(--font-ui);
+  color:var(--text);
+  background:var(--bg);
+  min-height:100vh;
+  overflow-x:hidden;
+  -webkit-font-smoothing:antialiased;
+}
+button,input,textarea,select{font:inherit}
+button{cursor:pointer}
+
+.aurora-bg{
+  position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden;
+  background:
+    radial-gradient(900px 600px at 15% -10%,color-mix(in srgb,var(--accent-2) 26%,transparent),transparent 65%),
+    radial-gradient(820px 580px at 88% 8%,color-mix(in srgb,var(--accent-3) 22%,transparent),transparent 65%),
+    radial-gradient(1100px 700px at 50% 100%,color-mix(in srgb,var(--accent) 18%,transparent),transparent 70%),
+    linear-gradient(180deg,#060915 0%,#0b1126 55%,#050712 100%);
+}
+#starCanvas{position:fixed;inset:0;z-index:0;pointer-events:none;width:100%;height:100%}
+
+.wrap{width:min(1140px,calc(100% - 28px));margin:0 auto;position:relative;z-index:1}
+
+.topbar{
+  position:sticky;top:12px;z-index:20;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px 18px;margin-top:14px;
+  border-radius:999px;
+  background:rgba(10,16,35,.66);
+  border:1px solid rgba(255,255,255,.1);
+  backdrop-filter:blur(18px);
+  box-shadow:0 12px 40px rgba(0,0,0,.35);
+}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;letter-spacing:.2em;font-size:13px;text-transform:uppercase}
+.brand-dot{width:10px;height:10px;border-radius:50%;background:linear-gradient(135deg,var(--accent),var(--accent-2));box-shadow:0 0 16px var(--accent)}
+.brand span{color:var(--accent)}
+.top-actions{display:flex;gap:7px;flex-wrap:wrap}
+
+.btn{
+  border:1px solid rgba(255,255,255,.14);
+  color:var(--text);
+  background:linear-gradient(135deg,rgba(255,255,255,.1),rgba(255,255,255,.03));
+  padding:11px 17px;border-radius:14px;
+  font-weight:600;font-size:13px;
+  transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease,background .2s ease;
+  display:inline-flex;align-items:center;gap:7px;justify-content:center;
+}
+.btn:hover:not(:disabled){transform:translateY(-2px);border-color:color-mix(in srgb,var(--accent) 65%,#fff 20%);box-shadow:0 10px 28px color-mix(in srgb,var(--accent) 18%,transparent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+.btn.primary{
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#080c1a;border:0;font-weight:800;
+  box-shadow:0 10px 30px color-mix(in srgb,var(--accent) 32%,transparent);
+}
+.btn.soft{background:color-mix(in srgb,var(--accent-3) 16%,rgba(15,23,48,.8));border-color:color-mix(in srgb,var(--accent-3) 40%,transparent)}
+.btn.small{padding:8px 12px;font-size:12px;border-radius:11px}
+
+.hero{text-align:center;padding:58px 0 36px}
+.pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:7px 15px;border-radius:999px;
+  font-size:11px;letter-spacing:.26em;text-transform:uppercase;
+  color:var(--accent-2);
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.12);
+}
+.hero h1{
+  font-family:var(--font-display);
+  font-size:clamp(54px,11vw,122px);
+  font-weight:700;line-height:.94;letter-spacing:.04em;
+  margin:20px 0 12px;
+  background:linear-gradient(115deg,#ffffff 8%,var(--accent) 38%,var(--accent-2) 68%,var(--accent-3) 95%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  filter:drop-shadow(0 16px 46px color-mix(in srgb,var(--accent) 28%,transparent));
+}
+.hero h1 .year{
+  display:block;
+  font-family:var(--font-ui);
+  font-size:clamp(18px,3.2vw,34px);
+  font-weight:800;letter-spacing:.48em;
+  margin-top:8px;opacity:.92;
+}
+.tagline{color:#d8e1f5;letter-spacing:.22em;font-size:clamp(11px,1.8vw,13px);text-transform:uppercase}
+
+.portal{width:min(330px,70vw);aspect-ratio:1;margin:34px auto 26px;position:relative;display:grid;place-items:center}
+.portal-ring{position:absolute;inset:0;border-radius:50%;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);animation:spin 22s linear infinite;box-shadow:0 0 40px color-mix(in srgb,var(--accent) 18%,transparent)}
+.portal-ring.r2{inset:10%;border-style:dashed;border-color:color-mix(in srgb,var(--accent-2) 55%,transparent);animation:spin 15s linear infinite reverse}
+.portal-ring.r3{inset:20%;border-color:color-mix(in srgb,var(--accent-3) 50%,transparent);animation:spin 28s linear infinite}
+.portal-core{
+  width:56%;height:56%;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,rgba(255,255,255,.35),color-mix(in srgb,var(--accent) 45%,transparent) 42%,color-mix(in srgb,var(--accent-3) 28%,rgba(11,17,37,.95)) 78%);
+  display:grid;place-items:center;
+  box-shadow:0 0 70px color-mix(in srgb,var(--accent) 32%,transparent),inset 0 0 36px rgba(255,255,255,.18);
+  animation:pulse 4.5s ease-in-out infinite;
+}
+.portal-core span{font-family:var(--font-display);font-size:clamp(34px,6vw,54px);color:#fff;font-style:italic}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes pulse{50%{transform:scale(1.045);filter:brightness(1.18)}}
+
+.hero p{max-width:620px;margin:0 auto 24px;color:var(--muted);line-height:1.75;font-size:15px}
+.hero-cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+
+.section{
+  margin:26px 0;
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:clamp(20px,3.2vw,32px);
+  box-shadow:var(--shadow);
+  backdrop-filter:blur(20px);
+}
+.section-head{display:flex;align-items:flex-start;justify-content:space-between;gap:14px;margin-bottom:22px;flex-wrap:wrap}
+.section h2{font-family:var(--font-display);font-size:clamp(28px,4vw,38px);font-weight:700;margin:0;line-height:1.05;background:linear-gradient(90deg,#fff,var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:13px;color:var(--muted);line-height:1.6;margin-top:4px}
+.badge{font-size:11px;letter-spacing:.22em;text-transform:uppercase;padding:6px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.14);color:var(--accent-2);background:rgba(255,255,255,.04)}
+
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.field{display:flex;flex-direction:column;gap:7px}
+.field.full{grid-column:1/-1}
+.field label{font-size:12px;font-weight:600;color:#dce4f6;letter-spacing:.03em}
+.field input,.field textarea,.field select{
+  width:100%;background:var(--panel-strong);
+  border:1px solid rgba(255,255,255,.13);
+  border-radius:14px;padding:13px 14px;color:#fff;outline:none;
+  transition:border-color .2s,box-shadow .2s;
+}
+.field textarea{min-height:98px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{
+  border-color:var(--accent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 20%,transparent);
+}
+.hint{font-size:11.5px;color:#93a1c2;line-height:1.5}
+
+.sample-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.chip{
+  border:1px solid rgba(255,255,255,.14);
+  background:rgba(255,255,255,.05);
+  color:#e8eefc;padding:7px 13px;border-radius:999px;font-size:12px;font-weight:600;
+  transition:.2s;
+}
+.chip:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 18%,transparent)}
+
+.photo-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(98px,1fr));gap:10px;margin-top:10px}
+.photo{height:98px;border:1px dashed rgba(255,255,255,.22);border-radius:14px;overflow:hidden;position:relative;background:#0a1229}
+.photo img{width:100%;height:100%;object-fit:cover}
+.photo button{position:absolute;right:6px;top:6px;border:0;background:rgba(0,0,0,.72);color:#fff;border-radius:50%;width:24px;height:24px;font-size:14px;line-height:1}
+
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.switch{display:flex;gap:9px;align-items:center;color:#d6def0;font-size:13px;margin-top:4px}
+.switch input{accent-color:var(--accent);width:17px;height:17px}
+
+.preview-shell{
+  position:relative;overflow:hidden;border-radius:22px;min-height:470px;
+  border:1px solid rgba(255,255,255,.14);
+  background:
+    radial-gradient(circle at 50% 22%,color-mix(in srgb,var(--accent) 24%,transparent),transparent 52%),
+    radial-gradient(circle at 82% 85%,color-mix(in srgb,var(--accent-3) 20%,transparent),transparent 58%),
+    linear-gradient(160deg,#0c1430 0%,#070b1a 100%);
+}
+.preview-screen{
+  min-height:420px;padding:34px 24px 18px;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  animation:fadeSlide .45s ease;
+}
+@keyframes fadeSlide{from{opacity:0;transform:translateY(12px) scale(.99)}to{opacity:1;transform:none}}
+.preview-screen .kicker{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--accent-2);font-weight:700}
+.preview-screen .pname{font-size:clamp(14px,2.4vw,19px);letter-spacing:.22em;text-transform:uppercase;color:#dce6fa;margin-top:8px}
+.preview-screen h2{
+  font-family:var(--font-display);font-size:clamp(36px,6.8vw,68px);font-weight:700;
+  margin:10px 0;line-height:1.02;
+  background:linear-gradient(110deg,#fff,var(--accent),var(--accent-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.preview-screen p{max-width:670px;color:#e7ecf8;line-height:1.8;white-space:pre-wrap;font-size:15px;margin:8px 0}
+.preview-photo{max-width:min(450px,84%);max-height:230px;object-fit:cover;border-radius:16px;border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);box-shadow:0 18px 50px rgba(0,0,0,.55);margin:12px 0}
+.photo-nav{display:flex;gap:8px;align-items:center;margin-top:6px}
+.music-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  margin:0 20px 14px;padding:10px 14px;border-radius:14px;
+  background:rgba(6,10,24,.62);border:1px solid rgba(255,255,255,.1);font-size:12px;color:#d6dff3;
+}
+.progress{display:flex;gap:8px;justify-content:center;margin:8px 0 14px}
+.dot{width:9px;height:9px;border-radius:999px;background:rgba(255,255,255,.22);transition:.25s}
+.dot.active{width:26px;background:linear-gradient(90deg,var(--accent),var(--accent-2));box-shadow:0 0 14px var(--accent)}
+.preview-controls{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;padding:0 18px 22px}
+
+.footer{padding:30px 0 42px;text-align:center;color:#7e8dad;font-size:12px;letter-spacing:.08em}
+.toast{
+  position:fixed;bottom:22px;left:50%;transform:translate(-50%,24px);
+  background:linear-gradient(135deg,var(--accent),var(--accent-2));
+  color:#080c1a;padding:12px 20px;border-radius:14px;font-weight:800;font-size:13px;
+  opacity:0;pointer-events:none;transition:.25s;z-index:50;max-width:92%;text-align:center;
+  box-shadow:0 14px 40px rgba(0,0,0,.45);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.hidden{display:none!important}
+.modal{position:fixed;inset:0;background:rgba(3,5,14,.78);backdrop-filter:blur(8px);z-index:60;display:grid;place-items:center;padding:16px}
+.modal-card{width:min(520px,100%);background:#0f1730;border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:var(--shadow)}
+.modal-card h3{font-family:var(--font-display);font-size:30px;margin:0 0 10px;color:var(--accent)}
+.modal-card p{color:#c9d3e8;line-height:1.7;font-size:14px;white-space:pre-line}
+
+@media(max-width:720px){
+  .grid{grid-template-columns:1fr}
+  .topbar{border-radius:20px;padding:12px 14px}
+  .hero{padding-top:38px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
-<body>
-<div class="stars"></div>
+<body data-theme="gold">
+<div class="aurora-bg"></div>
+<canvas id="starCanvas" aria-hidden="true"></canvas>
+
 <div class="wrap">
-<header class="top">
- <div class="brand">TIME<span>BRIDGE</span> <span style="color:#9eabc6">2027</span></div>
- <div class="top-actions">
-  <button class="btn small" id="aboutBtn">About</button>
-  <button class="btn small" id="loadDemoBtn">Demo</button>
-  <button class="btn small" id="resetBtn">Reset</button>
- </div>
-</header>
-<section class="hero">
- <div class="eyebrow">A New Year Digital Experience</div>
- <h1>TIMEBRIDGE<br><span style="font-size:.48em;letter-spacing:.3em">2027</span></h1>
- <div class="tagline">ONE WISH. ONE MEMORY. ONE FUTURE.</div>
- <div class="portal"><div class="orbit"></div><div class="portal-core"><span>✦</span></div></div>
- <p>Don't just send a wish. Send an experience. Create a personal journey through memories, future dreams and an unforgettable surprise.</p>
- <button class="btn primary" onclick="document.getElementById('studio').scrollIntoView({behavior:'smooth'})">CREATE YOUR EXPERIENCE&nbsp; ✦</button>
-</section>
+  <header class="topbar">
+    <div class="brand"><span class="brand-dot"></span>TIME<span>BRIDGE</span> <span style="color:#93a2c4">2027</span></div>
+    <div class="top-actions">
+      <button type="button" class="btn small" id="aboutBtn">About</button>
+      <button type="button" class="btn small" id="loadDemoBtn">Demo</button>
+      <button type="button" class="btn small" id="resetBtn">Reset</button>
+    </div>
+  </header>
 
-<section class="section" id="studio">
- <div class="section-head"><div><h2>✧ Wish Maker Studio</h2><div class="sub">Create a personal TIMEBRIDGE experience for someone special.</div></div><span class="eyebrow">CREATOR</span></div>
- <div class="grid">
-  <div class="field"><label for="toName">Recipient name *</label><input id="toName" maxlength="60" placeholder="e.g. Amila"></div>
-  <div class="field"><label for="fromName">Your name *</label><input id="fromName" maxlength="60" placeholder="e.g. Nilupul"></div>
-  <div class="field"><label for="language">Greeting language</label><select id="language"><option value="en">English</option><option value="si">සිංහල</option><option value="ta">தமிழ்</option></select></div>
-  <div class="field"><label for="theme">Visual theme</label><select id="theme"><option value="gold">Golden Universe</option><option value="blue">Future Blue</option><option value="rose">Rose Galaxy</option></select></div>
-  <div class="field full"><label for="intro">Personal opening message</label><textarea id="intro" placeholder="A little message before the journey begins..."></textarea></div>
-  <div class="field full"><label>Memory Gallery (up to 10 photos)</label><input id="photos" type="file" accept="image/*" multiple><div class="hint">Photos stay on this device until you export a greeting package. Keep images reasonably small for smooth sharing.</div><div id="photoList" class="photo-list"></div></div>
-  <div class="field full"><label for="memoryTitle">Memory title</label><input id="memoryTitle" maxlength="100" placeholder="A moment worth keeping..."></div>
-  <div class="field full"><label for="memoryText">Memory message</label><textarea id="memoryText" placeholder="Write about a favourite memory from the year..."></textarea></div>
-  <div class="field full"><label>Voice message</label><div class="row"><button class="btn small" id="recordBtn">● Start recording</button><button class="btn small" id="stopBtn" disabled>Stop</button><label class="btn small" for="audioFile">Upload audio</label><input id="audioFile" class="hidden" type="file" accept="audio/*"><span id="recordStatus" class="record-status">No voice message yet</span></div><audio id="audioPlayer" controls class="hidden" style="width:100%;margin-top:8px"></audio></div>
-  <div class="field full"><label for="futureWish">Your 2027 future wish</label><textarea id="futureWish" placeholder="May 2027 bring you..."></textarea></div>
-  <div class="field full"><label for="surprise">Unexpected surprise message</label><textarea id="surprise" placeholder="One last message from the heart..."></textarea></div>
-  <div class="field"><label for="musicFile">Optional background music</label><input id="musicFile" type="file" accept="audio/*"><span class="hint">Use music you own or have permission to use.</span></div>
-  <div class="field"><label>Experience options</label><label class="switch"><input type="checkbox" id="autoSound"> Play audio when opened (browser may require tap)</label><label class="switch"><input type="checkbox" id="showReply" checked> Enable Wish Back reply</label></div>
- </div>
- <div class="row" style="margin-top:18px"><button class="btn primary" id="previewBtn">Preview Experience ✦</button><button class="btn" id="saveBtn">Save on this device</button><button class="btn" id="clearBtn">Clear form</button></div>
-</section>
+  <section class="hero">
+    <div class="pill">✦ A New Year Digital Experience</div>
+    <h1>TIMEBRIDGE<span class="year">2027</span></h1>
+    <div class="tagline">One Wish · One Memory · One Future</div>
+    <div class="portal">
+      <div class="portal-ring"></div>
+      <div class="portal-ring r2"></div>
+      <div class="portal-ring r3"></div>
+      <div class="portal-core"><span>✦</span></div>
+    </div>
+    <p>Don't just send a wish — send a luminous moment. Craft a multi-chapter New Year greeting with memories, voice notes, music, a shareable poster, and a sealed time capsule.</p>
+    <div class="hero-cta">
+      <button type="button" class="btn primary" id="goStudioBtn">Create Your Experience ✦</button>
+      <button type="button" class="btn" id="goPreviewBtn">Open Live Preview →</button>
+    </div>
+  </section>
 
-<section class="section" id="experience">
- <div class="section-head"><div><h2>✧ Experience Preview</h2><div class="sub">Move through the six moments of your personal greeting.</div></div><span class="eyebrow">LIVE PREVIEW</span></div>
- <div class="preview-shell">
-  <div class="preview-screen" id="previewScreen">
-   <div class="eyebrow">YOUR JOURNEY BEGINS</div><div style="font-size:48px;color:#e8c878;margin:15px">✧</div>
-   <h2>TIMEBRIDGE 2027</h2><p>Create your greeting in Wish Maker Studio, then press Preview Experience.</p>
-   <div class="pname">ONE WISH · ONE MEMORY · ONE FUTURE</div>
-  </div>
-  <div class="progress" id="progress"><span class="dot active"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="dot"></span></div>
-  <div class="preview-controls"><button class="btn" id="prevStep">← Back</button><button class="btn primary" id="nextStep">Begin journey →</button></div>
- </div>
- <div class="row" style="justify-content:center;margin-top:15px"><button class="btn" id="posterBtn">Export Greeting Image</button><button class="btn" id="videoBtn">Record Greeting Video</button></div>
- <p class="hint" style="text-align:center">Video export records the animated preview in real time. Browser/device support varies; keep this tab open during recording.</p>
-</section>
+  <section class="section" id="studio">
+    <div class="section-head">
+      <div>
+        <h2>Wish Maker Studio</h2>
+        <div class="sub">Pick a ready-made greeting sample or personalize every chapter in English, Sinhala, or Tamil.</div>
+      </div>
+      <span class="badge">Creator Studio</span>
+    </div>
 
-<section class="section" id="sharing">
- <div class="section-head"><div><h2>✧ Sharing & Time Capsule</h2><div class="sub">Export a portable greeting, share it, or save a future message.</div></div></div>
- <div class="row">
-  <button class="btn primary" id="exportBtn">Export Greeting Package (.json)</button>
-  <label class="btn" for="importFile">Import Greeting Package</label><input id="importFile" class="hidden" type="file" accept=".json,application/json">
-  <button class="btn" id="whatsappBtn">WhatsApp Share</button>
-  <button class="btn" id="shareBtn">Share</button>
-  <button class="btn" id="capsuleBtn">Save Time Capsule</button>
- </div>
- <div class="sub" style="margin-top:14px">Personal greeting link: publish this HTML file on HTTPS hosting (for example GitHub Pages), then share the hosted URL. A local single HTML file cannot create a public link or upload your photos/audio by itself. For a portable offline greeting, export the package and send the JSON file with this HTML app.</div>
- <div class="field" style="margin-top:16px"><label for="replyText">Wish Back — recipient's reply</label><textarea id="replyText" placeholder="Write your wish back here..."></textarea><div class="row"><button class="btn small" id="replyExportBtn">Export reply</button><span class="hint">Reply is saved locally on this device.</span></div></div>
- <div class="field" style="margin-top:16px"><label for="capsuleDate">Time Capsule unlock date</label><input type="date" id="capsuleDate"><div class="row"><button class="btn small" id="openCapsuleBtn">Check capsule</button><span id="capsuleStatus" class="hint">No capsule saved.</span></div></div>
-</section>
-<footer class="footer">TIMEBRIDGE 2027 · ONE WISH. ONE MEMORY. ONE FUTURE.<br><span style="opacity:.7">Created by Nilupul Sandaruwan</span></footer>
+    <div class="sample-bar" aria-label="Greeting samples">
+      <button type="button" class="chip" data-sample="friend">✨ Best Friend Sample</button>
+      <button type="button" class="chip" data-sample="family">🏡 Family Sample</button>
+      <button type="button" class="chip" data-sample="romantic">💫 Soulmate Sample</button>
+      <button type="button" class="chip" data-sample="sinhala">🇱🇰 සිංහල Sample</button>
+      <button type="button" class="chip" data-sample="tamil">🌺 தமிழ் Sample</button>
+    </div>
+
+    <div class="grid">
+      <div class="field"><label for="toName">Recipient name *</label><input id="toName" maxlength="60" placeholder="e.g. Amila"></div>
+      <div class="field"><label for="fromName">Your name *</label><input id="fromName" maxlength="60" placeholder="e.g. Nilupul"></div>
+      <div class="field">
+        <label for="language">Greeting language</label>
+        <select id="language">
+          <option value="en">English</option>
+          <option value="si">සිංහල</option>
+          <option value="ta">தமிழ்</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="theme">Visual theme</label>
+        <select id="theme">
+          <option value="gold">Solar Gold &amp; Cyan</option>
+          <option value="blue">Cyber Sapphire</option>
+          <option value="rose">Neon Rose Galaxy</option>
+          <option value="aurora">Emerald Aurora</option>
+        </select>
+      </div>
+
+      <div class="field full"><label for="intro">Personal opening message</label><textarea id="intro" placeholder="A warm note before the portal opens..."></textarea></div>
+
+      <div class="field full">
+        <label>Memory Gallery (up to 10 photos)</label>
+        <input id="photos" type="file" accept="image/*" multiple>
+        <div class="hint">All photos stay locally on your device until you export a JSON package.</div>
+        <div id="photoList" class="photo-list"></div>
+      </div>
+
+      <div class="field full"><label for="memoryTitle">Memory title</label><input id="memoryTitle" maxlength="100" placeholder="A moment worth keeping..."></div>
+      <div class="field full"><label for="memoryText">Memory message</label><textarea id="memoryText" placeholder="Write about a favorite memory from the year..."></textarea></div>
+
+      <div class="field full">
+        <label>Voice message</label>
+        <div class="row">
+          <button type="button" class="btn small soft" id="recordBtn">● Start recording</button>
+          <button type="button" class="btn small" id="stopBtn" disabled>Stop</button>
+          <label class="btn small" for="audioFile">Upload audio</label>
+          <input id="audioFile" class="hidden" type="file" accept="audio/*">
+          <span id="recordStatus" class="hint">No voice message yet</span>
+        </div>
+        <audio id="audioPlayer" controls class="hidden" style="width:100%;margin-top:8px"></audio>
+      </div>
+
+      <div class="field full"><label for="futureWish">Your 2027 future wish</label><textarea id="futureWish" placeholder="May 2027 bring you..."></textarea></div>
+      <div class="field full"><label for="surprise">Unexpected surprise message</label><textarea id="surprise" placeholder="One last message from the heart..."></textarea></div>
+
+      <div class="field">
+        <label for="musicFile">Background music</label>
+        <input id="musicFile" type="file" accept="audio/*">
+        <span class="hint" id="musicStatus">No background track loaded.</span>
+      </div>
+      <div class="field">
+        <label>Experience options</label>
+        <label class="switch"><input type="checkbox" id="autoSound"> Auto-play music when stepping through preview</label>
+        <label class="switch"><input type="checkbox" id="showReply" checked> Enable Wish Back reply</label>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:20px">
+      <button type="button" class="btn primary" id="previewBtn">Preview Experience ✦</button>
+      <button type="button" class="btn" id="saveBtn">Save locally</button>
+      <button type="button" class="btn" id="clearBtn">Clear form</button>
+    </div>
+  </section>
+
+  <section class="section" id="experience">
+    <div class="section-head">
+      <div>
+        <h2>Experience Preview</h2>
+        <div class="sub">Step through all six chapters with photo cycling, voice playback, and background music.</div>
+      </div>
+      <span class="badge">Live Stage</span>
+    </div>
+
+    <div class="preview-shell">
+      <div class="preview-screen" id="previewScreen"></div>
+      <div class="music-bar">
+        <span id="musicLabel">♫ Ambient Music: None loaded</span>
+        <div class="row">
+          <button type="button" class="btn small" id="toggleMusicBtn" disabled>Play Music</button>
+          <button type="button" class="btn small" id="confettiBtn">✦ Burst Confetti</button>
+        </div>
+      </div>
+      <div class="progress" id="progress"></div>
+      <div class="preview-controls">
+        <button type="button" class="btn" id="prevStep">← Back</button>
+        <button type="button" class="btn primary" id="nextStep">Continue →</button>
+      </div>
+    </div>
+
+    <div class="row" style="justify-content:center;margin-top:16px">
+      <button type="button" class="btn" id="posterBtn">Export Greeting Poster (PNG)</button>
+      <button type="button" class="btn" id="videoBtn">Record Greeting Video (WebM)</button>
+    </div>
+    <p class="hint" style="text-align:center;margin-top:8px">Video export records the animated canvas in real time. Keep this tab open until download finishes.</p>
+  </section>
+
+  <section class="section" id="sharing">
+    <div class="section-head">
+      <div>
+        <h2>Sharing &amp; Time Capsule</h2>
+        <div class="sub">Export a portable greeting package, import a Wish Back reply, or lock a future capsule.</div>
+      </div>
+      <span class="badge">Vault &amp; Share</span>
+    </div>
+
+    <div class="row">
+      <button type="button" class="btn primary" id="exportBtn">Export Package (.json)</button>
+      <label class="btn" for="importFile">Import Package</label><input id="importFile" class="hidden" type="file" accept=".json,application/json">
+      <label class="btn" for="replyImportFile">Import Wish Back</label><input id="replyImportFile" class="hidden" type="file" accept=".json,application/json">
+      <button type="button" class="btn" id="whatsappBtn">WhatsApp Share</button>
+      <button type="button" class="btn" id="shareBtn">Share Link</button>
+      <button type="button" class="btn" id="capsuleBtn">Seal Time Capsule</button>
+    </div>
+
+    <div class="field" style="margin-top:18px">
+      <label for="replyText">Wish Back — recipient's reply</label>
+      <textarea id="replyText" placeholder="Write your wish back here..."></textarea>
+      <div class="row">
+        <button type="button" class="btn small" id="replyExportBtn">Export reply (.json)</button>
+        <span class="hint">Saved locally on this device.</span>
+      </div>
+    </div>
+
+    <div class="field" style="margin-top:18px">
+      <label for="capsuleDate">Time Capsule unlock date</label>
+      <input type="date" id="capsuleDate" value="2028-01-01">
+      <div class="row">
+        <button type="button" class="btn small" id="openCapsuleBtn">Check capsule</button>
+        <span id="capsuleStatus" class="hint">No capsule sealed yet.</span>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    TIMEBRIDGE 2027 · ONE WISH · ONE MEMORY · ONE FUTURE<br>
+    <span style="opacity:.75">Created by Nilupul Sandaruwan</span>
+  </footer>
 </div>
-<div class="toast" id="toast"></div>
-<div class="modal hidden" id="modal"><div class="modal-card"><h3 id="modalTitle">About TIMEBRIDGE</h3><p id="modalText"></p><div style="text-align:right"><button class="btn primary" id="closeModal">Close</button></div></div></div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal hidden" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <h3 id="modalTitle">About TIMEBRIDGE</h3>
+    <p id="modalText"></p>
+    <div style="text-align:right;margin-top:16px"><button type="button" class="btn primary" id="closeModal">Close</button></div>
+  </div>
+</div>
+
 <script>
-(()=>{'use strict';
-const $=id=>document.getElementById(id);
-const fields=['toName','fromName','language','theme','intro','memoryTitle','memoryText','futureWish','surprise','autoSound','showReply'];
-let photos=[],voiceBlob=null,musicBlob=null,voiceURL=null,musicURL=null,recorder=null,recChunks=[],step=0,capsule=null;
-const defaultText={
- en:{welcome:'A journey made just for you',memory:'A memory to keep forever',future:'A beautiful year is waiting',surprise:'A little surprise for you',reply:'Your wish back',next:'Continue',finish:'Celebrate 2027'},
- si:{welcome:'ඔබ වෙනුවෙන්ම සැකසූ ගමනක්',memory:'සදා මතකයේ රැඳෙන මොහොතක්',future:'ලස්සන අලුත් අවුරුද්දක් ඔබ එනතුරු',surprise:'ඔබ වෙනුවෙන් පුංචි පුදුමයක්',reply:'ඔබේ සුබ පැතුම',next:'ඉදිරියට',finish:'2027 සමරමු'},
- ta:{welcome:'உங்களுக்காக உருவாக்கப்பட்ட பயணம்',memory:'என்றும் நினைவில் நிற்கும் தருணம்',future:'அழகான புதிய ஆண்டு காத்திருக்கிறது',surprise:'உங்களுக்கான சிறிய ஆச்சரியம்',reply:'உங்கள் வாழ்த்து',next:'தொடரவும்',finish:'2027 கொண்டாடுவோம்'}
-};
-function toast(msg){$('toast').textContent=msg;$('toast').classList.add('show');setTimeout(()=>$('toast').classList.remove('show'),2800)}
-function val(id){return $(id).type==='checkbox'?$(id).checked:$(id).value}
-function readFile(file){return new Promise((res,rej)=>{const r=new FileReader();r.onload=()=>res(r.result);r.onerror=rej;r.readAsDataURL(file)})}
-function download(blob,name){const a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1500)}
-function safeName(s){return (s||'TIMEBRIDGE').replace(/[^a-z0-9-_]/gi,'_').slice(0,45)}
-function data(){return {app:'TIMEBRIDGE 2027',version:1,createdAt:new Date().toISOString(),content:Object.fromEntries(fields.map(k=>[k,val(k)])),photos,voice:voiceBlob?{data:voiceData,type:voiceBlob.type}:null,music:musicBlob?{data:musicData,type:musicBlob.type}:null}}
-let voiceData=null,musicData=null;
-function applyData(d){if(!d||d.app!=='TIMEBRIDGE 2027'||!d.content)throw Error('This is not a valid TIMEBRIDGE package.');fields.forEach(k=>{if(d.content[k]!==undefined){if($(k).type==='checkbox')$(k).checked=!!d.content[k];else $(k).value=d.content[k]}});photos=Array.isArray(d.photos)?d.photos.slice(0,10):[];voiceData=d.voice?.data||null;musicData=d.music?.data||null;voiceBlob=voiceData?dataBlob(voiceData,d.voice.type):null;musicBlob=musicData?dataBlob(musicData,d.music.type):null;refreshMedia();renderPhotos();renderStep();toast('Greeting package imported.')}
-function dataBlob(url,type){const [head,b64]=url.split(',');const bin=atob(b64||'');const arr=new Uint8Array(bin.length);for(let i=0;i<bin.length;i++)arr[i]=bin.charCodeAt(i);return new Blob([arr],{type:type||head.match(/data:(.*?);/)?.[1]||'application/octet-stream'})}
-function refreshMedia(){if(voiceURL)URL.revokeObjectURL(voiceURL);if(musicURL)URL.revokeObjectURL(musicURL);if(voiceBlob){voiceURL=URL.createObjectURL(voiceBlob);$('audioPlayer').src=voiceURL;$('audioPlayer').classList.remove('hidden');$('recordStatus').textContent='Voice message ready'}else{$('audioPlayer').classList.add('hidden');$('recordStatus').textContent='No voice message yet'}if(musicBlob){musicURL=URL.createObjectURL(musicBlob)}}
-function renderPhotos(){$('photoList').innerHTML='';photos.forEach((p,i)=>{const d=document.createElement('div');d.className='photo';const im=document.createElement('img');im.src=p.data;im.alt='Memory photo '+(i+1);const b=document.createElement('button');b.textContent='×';b.title='Remove photo';b.onclick=()=>{photos.splice(i,1);renderPhotos()};d.append(im,b);$('photoList').append(d)})}
-$('photos').addEventListener('change',async e=>{const files=[...e.target.files].slice(0,10-photos.length);for(const f of files){if(!f.type.startsWith('image/'))continue;if(f.size>8*1024*1024){toast('Each photo must be under 8 MB.');continue}photos.push({name:f.name,type:f.type,data:await readFile(f)})}renderPhotos();e.target.value=''});
-$('audioFile').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;if(f.size>15*1024*1024){toast('Audio file must be under 15 MB.');return}voiceData=await readFile(f);voiceBlob=f;refreshMedia()});
-$('musicFile').addEventListener('change',async e=>{const f=e.target.files[0];if(!f)return;if(f.size>15*1024*1024){toast('Music file must be under 15 MB.');return}musicData=await readFile(f);musicBlob=f;toast('Background music loaded.')});
-$('recordBtn').onclick=async()=>{if(!navigator.mediaDevices?.getUserMedia||!window.MediaRecorder){toast('Voice recording is not supported in this browser.');return}try{const stream=await navigator.mediaDevices.getUserMedia({audio:true});recChunks=[];recorder=new MediaRecorder(stream);recorder.ondataavailable=e=>{if(e.data.size)recChunks.push(e.data)};recorder.onstop=async()=>{voiceBlob=new Blob(recChunks,{type:recorder.mimeType||'audio/webm'});voiceData=await readFile(new File([voiceBlob],'voice-message.webm',{type:voiceBlob.type}));stream.getTracks().forEach(t=>t.stop());refreshMedia()};recorder.start();$('recordBtn').disabled=true;$('stopBtn').disabled=false;$('recordStatus').textContent='Recording…'}catch(e){toast('Microphone permission was not granted.')}};
-$('stopBtn').onclick=()=>{if(recorder&&recorder.state!=='inactive'){recorder.stop();$('recordBtn').disabled=false;$('stopBtn').disabled=true}};
-function validate(){if(!$('toName').value.trim()||!$('fromName').value.trim()){toast('Please enter the recipient and sender names.');$('toName').focus();return false}return true}
-function renderStep(){const lang=val('language'),t=defaultText[lang]||defaultText.en,screen=$('previewScreen'),to=val('toName')||'Someone special',from=val('fromName')||'Someone';let title='',body='',extra='',photo='';
-const theme=val('theme');const colors={gold:['#e8c878','#9ccaff'],blue:['#9ccaff','#c6d9ff'],rose:['#f3b4c8','#d7b8ff']}[theme]||['#e8c878','#9ccaff'];screen.style.setProperty('--gold',colors[0]);
-if(step===0){title='TIMEBRIDGE 2027';body=val('intro')||t.welcome;extra=`A personal journey for ${to}`;}
-if(step===1){title=t.memory;body=val('memoryText')||'Some moments become part of our story.';extra=val('memoryTitle')||'2026 · A moment worth keeping';if(photos[0])photo=photos[0].data}
-if(step===2){title=t.future;body=val('futureWish')||'May the new year bring you happiness, courage and beautiful beginnings.';extra='2027 · A new chapter begins';}
-if(step===3){title=t.surprise;body=val('surprise')||'You make the world brighter just by being in it. Happy New Year!';extra='A message from '+from;}
-if(step===4){title='HAPPY NEW YEAR';body=`${to}, may your 2027 shine with love, peace and unforgettable moments.`;extra='✦ 2027 ✦';}
-if(step===5){title=t.reply;body=val('showReply')?'Your turn to send a wish back.':'Keep this moment close to your heart.';extra='ONE WISH · ONE MEMORY · ONE FUTURE';}
-screen.innerHTML=`<div class="eyebrow">${['THE PORTAL','THE MEMORY DOOR','THE FUTURE DOOR','THE UNEXPECTED SURPRISE','A NEW BEGINNING','WISH BACK'][step]}</div><div style="font-size:42px;color:${colors[0]};margin:10px">✧</div><div class="pname">${escapeHTML(to)}</div><h2>${escapeHTML(title)}</h2>${photo?`<img class="preview-photo" src="${photo}" alt="Memory">`:''}<p>${escapeHTML(body)}</p><div class="pname">${escapeHTML(extra)}</div><div style="margin-top:25px;color:#9aa9c5;font-size:12px">FROM ${escapeHTML(from.toUpperCase())}</div>`;
-[...$('progress').children].forEach((d,i)=>d.classList.toggle('active',i===step));$('prevStep').disabled=step===0;$('nextStep').textContent=step===5?'Replay ↻':(step===4?'Wish Back →':'Continue →');
-}
-function escapeHTML(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-$('previewBtn').onclick=()=>{if(validate()){step=0;renderStep();$('experience').scrollIntoView({behavior:'smooth'})}};
-$('nextStep').onclick=()=>{step=step===5?0:Math.min(5,step+1);renderStep();if(step===5&&val('showReply'))$('replyText').focus({preventScroll:true})};
-$('prevStep').onclick=()=>{step=Math.max(0,step-1);renderStep()};
-$('saveBtn').onclick=()=>{try{localStorage.setItem('timebridge2027',JSON.stringify(data()));toast('Saved on this device.')}catch(e){toast('Could not save. Export a package; storage may be full.')}};
-function loadSaved(){try{const d=JSON.parse(localStorage.getItem('timebridge2027'));if(d)applyData(d)}catch(e){toast('Saved data could not be loaded.')}}
-$('exportBtn').onclick=async()=>{if(!validate())return;try{const d=data();const blob=new Blob([JSON.stringify(d)],{type:'application/json'});download(blob,`TIMEBRIDGE-2027-${safeName(val('toName'))}.json`);toast('Greeting package exported.')}catch(e){toast('Export failed: '+e.message)}};
-$('importFile').onchange=async e=>{const f=e.target.files[0];if(!f)return;if(f.size>100*1024*1024){toast('Package is too large (maximum 100 MB).');return}try{applyData(JSON.parse(await f.text()));$('studio').scrollIntoView({behavior:'smooth'})}catch(err){toast('Import failed: '+err.message)}e.target.value=''};
-$('whatsappBtn').onclick=()=>{const msg=`✨ TIMEBRIDGE 2027 ✨\nA personal New Year experience for ${val('toName')||'you'}.\nOne Wish. One Memory. One Future.\n${location.protocol.startsWith('http')?location.href.split('#')[0]:'I am sending you my TIMEBRIDGE greeting package.'}`;window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank','noopener')};
-$('shareBtn').onclick=async()=>{const url=location.href.split('#')[0];if(navigator.share){try{await navigator.share({title:'TIMEBRIDGE 2027',text:`A New Year experience for ${val('toName')||'you'} — One Wish. One Memory. One Future.`,url})}catch(e){}}else{try{await navigator.clipboard.writeText(url);toast('Page link copied. Host this file online before sharing it.')}catch(e){toast('Use the browser address bar to copy the link.')}}};
-$('posterBtn').onclick=()=>{if(!validate())return;const c=document.createElement('canvas');c.width=1080;c.height=1350;const x=c.getContext('2d'),g=x.createRadialGradient(540,430,20,540,650,850);g.addColorStop(0,val('theme')==='blue'?'#314d7b':val('theme')==='rose'?'#633b62':'#4b3b24');g.addColorStop(1,'#070b19');x.fillStyle=g;x.fillRect(0,0,1080,1350);for(let i=0;i<170;i++){x.fillStyle=`rgba(255,225,160,${Math.random()*.7})`;x.beginPath();x.arc(Math.random()*1080,Math.random()*1350,Math.random()*2+1,0,Math.PI*2);x.fill()}x.textAlign='center';x.fillStyle='#f6dda0';x.font='700 42px Arial';x.fillText('A NEW YEAR DIGITAL EXPERIENCE',540,180);x.font='800 100px Arial';x.fillText('TIMEBRIDGE',540,360);x.font='700 150px Arial';x.fillText('2027',540,520);x.strokeStyle='#d7b76b';x.lineWidth=3;x.beginPath();x.arc(540,700,120,0,Math.PI*2);x.stroke();x.font='70px Arial';x.fillText('✦',540,725);x.fillStyle='#e8edf8';x.font='48px Arial';x.fillText(`For ${val('toName')}`,540,920);x.font='34px Arial';wrapText(x,val('futureWish')||'May your year shine with happiness and beautiful beginnings.',540,1010,850,52);x.fillStyle='#d9bd7b';x.font='28px Arial';x.fillText(`With love, ${val('fromName')}`,540,1200);x.fillStyle='#8995af';x.font='18px Arial';x.fillText('ONE WISH · ONE MEMORY · ONE FUTURE',540,1280);c.toBlob(b=>download(b,`TIMEBRIDGE-2027-${safeName(val('toName'))}.png`),'image/png')};
-function wrapText(ctx,text,x,y,maxWidth,lineHeight){let words=String(text).split(/\s+/),line='';for(let n=0;n<words.length;n++){let test=line+words[n]+' ';if(ctx.measureText(test).width>maxWidth&&n>0){ctx.fillText(line,x,y);line=words[n]+' ';y+=lineHeight}else line=test}ctx.fillText(line,x,y)}
-$('videoBtn').onclick=async()=>{if(!validate())return;if(!HTMLCanvasElement.prototype.captureStream||!window.MediaRecorder){toast('Video recording is not supported in this browser. Try Chrome or Edge.');return}const c=document.createElement('canvas');c.width=1280;c.height=720;const ctx=c.getContext('2d'),stream=c.captureStream(30);let chunks=[];let mr;try{mr=new MediaRecorder(stream,{mimeType:MediaRecorder.isTypeSupported('video/webm;codecs=vp9')?'video/webm;codecs=vp9':'video/webm'});}catch(e){toast('Cannot start video recorder on this device.');return}mr.ondataavailable=e=>{if(e.data.size)chunks.push(e.data)};mr.onstop=()=>{download(new Blob(chunks,{type:mr.mimeType||'video/webm'}),`TIMEBRIDGE-2027-${safeName(val('toName'))}.webm`);stream.getTracks().forEach(t=>t.stop());toast('Greeting video exported.')};mr.start();$('videoBtn').disabled=true;$('videoBtn').textContent='Recording…';const scenes=[['TIMEBRIDGE','2027'],['THE MEMORY DOOR',val('memoryTitle')||'A moment worth keeping'],['THE FUTURE DOOR',val('futureWish')||'May your dreams come true'],['A SURPRISE FOR YOU',val('surprise')||'You are appreciated'],['HAPPY NEW YEAR',val('toName')+' · 2027']];let start=performance.now(),duration=15000;function frame(now){let elapsed=now-start,idx=Math.min(scenes.length-1,Math.floor(elapsed/3000)),local=(elapsed%3000)/3000;let grd=ctx.createRadialGradient(640,330,10,640,360,780);grd.addColorStop(0,'#283b65');grd.addColorStop(1,'#070b19');ctx.fillStyle=grd;ctx.fillRect(0,0,1280,720);for(let i=0;i<100;i++){let xx=(i*137+now*.012)%1280,yy=(i*71)%720;ctx.fillStyle='rgba(240,210,140,.55)';ctx.fillRect(xx,yy,2,2)}ctx.textAlign='center';ctx.globalAlpha=Math.min(1,local*4,(1-local)*4+0.2);ctx.fillStyle='#f3d990';ctx.font='bold 68px Arial';ctx.fillText(scenes[idx][0],640,300);ctx.fillStyle='#edf2ff';ctx.font='32px Arial';let sub=scenes[idx][1];ctx.fillText(String(sub).slice(0,65),640,380);ctx.font='22px Arial';ctx.fillStyle='#9eb9db';ctx.fillText('ONE WISH · ONE MEMORY · ONE FUTURE',640,610);ctx.globalAlpha=1;if(elapsed<duration)requestAnimationFrame(frame);else{mr.stop();$('videoBtn').disabled=false;$('videoBtn').textContent='Record Greeting Video'}}requestAnimationFrame(frame)};
-$('capsuleBtn').onclick=()=>{if(!validate())return;const d=data();capsule={unlock:$('capsuleDate').value||'2028-01-01',savedAt:new Date().toISOString(),message:d.content.futureWish||d.content.surprise||'A wish for the future.',from:d.content.fromName,to:d.content.toName};try{localStorage.setItem('timebridgeCapsule',JSON.stringify(capsule));$('capsuleStatus').textContent='Capsule saved. Unlock date: '+capsule.unlock;toast('Time Capsule saved on this device. Export your greeting for backup.')}catch(e){toast('Could not save capsule.')}};
-$('openCapsuleBtn').onclick=()=>{try{capsule=JSON.parse(localStorage.getItem('timebridgeCapsule'));if(!capsule){$('capsuleStatus').textContent='No capsule saved.';return}if(new Date().toISOString().slice(0,10)<capsule.unlock){$('capsuleStatus').textContent='Still sealed until '+capsule.unlock;toast('Your Time Capsule is still sealed.')}else{$('capsuleStatus').textContent='Opened: '+capsule.message;showModal('Your Time Capsule',`${capsule.message}\n\nFrom ${capsule.from} to ${capsule.to}`)}}catch(e){toast('Capsule could not be opened.')}};
-$('replyExportBtn').onclick=()=>{if(!$('replyText').value.trim()){toast('Write your reply first.');return}download(new Blob([JSON.stringify({app:'TIMEBRIDGE 2027 REPLY',reply:$('replyText').value,createdAt:new Date().toISOString()})],{type:'application/json'}),'TIMEBRIDGE-WISH-BACK.json')};
-$('clearBtn').onclick=()=>{if(confirm('Clear all creator fields and selected media?')){fields.forEach(k=>{if($(k).type==='checkbox')$(k).checked=k==='showReply';else $(k).value=''});photos=[];voiceBlob=musicBlob=null;voiceData=musicData=null;refreshMedia();renderPhotos();renderStep();toast('Form cleared.')}};
-$('resetBtn').onclick=()=>{if(confirm('Reset the app form? Saved package in local storage is not deleted.'))$('clearBtn').click()};
-function showModal(title,body){$('modalTitle').textContent=title;$('modalText').textContent=body;$('modal').classList.remove('hidden')}
-$('aboutBtn').onclick=()=>showModal('About TIMEBRIDGE 2027','A personal New Year digital experience: Memory + Future + Surprise. Create your greeting, preview it, then export a portable JSON package, image or video. Created by Nilupul Sandaruwan.');
-$('closeModal').onclick=()=>$('modal').classList.add('hidden');$('modal').onclick=e=>{if(e.target===$('modal'))$('modal').classList.add('hidden')};
-$('loadDemoBtn').onclick=()=>{const demo={app:'TIMEBRIDGE 2027',content:{toName:'Amila',fromName:'Nilupul',language:'en',theme:'gold',intro:'Some people make ordinary days extraordinary. This little journey is made just for you.',memoryTitle:'Moments we will always remember',memoryText:'Through every laugh, every challenge and every little adventure, the memories we made became part of our story.',futureWish:'May 2027 bring you good health, peace, new opportunities and countless reasons to smile.',surprise:'No matter how far the journey takes us, I hope we keep creating beautiful memories. Happy New Year!',autoSound:false,showReply:true},photos:[]};applyData(demo);$('experience').scrollIntoView({behavior:'smooth'})};
-fields.forEach(k=>$(k).addEventListener('input',()=>{if(step>=0)renderStep()}));
-loadSaved();renderPhotos();renderStep();
+(() => {
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const fields = ['toName','fromName','language','theme','intro','memoryTitle','memoryText','futureWish','surprise','autoSound','showReply'];
+  const CHAPTERS = ['THE PORTAL','THE MEMORY DOOR','THE FUTURE DOOR','THE UNEXPECTED SURPRISE','A NEW BEGINNING','WISH BACK'];
+  const I18N = {
+    en: {welcome:'A journey made just for you',memory:'A memory to keep forever',future:'A beautiful year is waiting',surprise:'A little surprise for you',reply:'Your wish back',nyTitle:'HAPPY NEW YEAR 2027'},
+    si: {welcome:'ඔබ වෙනුවෙන්ම සැකසූ ගමනක්',memory:'සදා මතකයේ රැඳෙන මොහොතක්',future:'ලස්සන අලුත් අවුරුද්දක් ඔබ එනතුරු',surprise:'ඔබ වෙනුවෙන් පුංචි පුදුමයක්',reply:'ඔබේ සුබ පැතුම',nyTitle:'සුබ අලුත් අවුරුද්දක් 2027'},
+    ta: {welcome:'உங்களுக்காக உருவாக்கப்பட்ட பயணம்',memory:'என்றும் நினைவில் நிற்கும் தருணம்',future:'அழகான புதிய ஆண்டு காத்திருக்கிறது',surprise:'உங்களுக்கான சிறிய ஆச்சரியம்',reply:'உங்கள் வாழ்த்து',nyTitle:'இனிய புத்தாண்டு வாழ்த்துக்கள் 2027'}
+  };
+  const SAMPLES = {
+    friend: {toName:'Kasun',fromName:'Nilupul',language:'en',theme:'gold',intro:'Some friendships turn ordinary calendars into constellations.',memoryTitle:'Late-Night Laughs & Chai',memoryText:'From unplanned road trips to 2 AM ideas that actually worked, 2026 was brighter because you were in it.',futureWish:'May 2027 bring bold wins, calm mornings, and zero regrets.',surprise:'Whatever happens this year, you always have a seat at my table.',autoSound:false,showReply:true},
+    family: {toName:'Amma & Thaththa',fromName:'Nilupul',language:'en',theme:'aurora',intro:'Every bridge forward starts with the roots that held us.',memoryTitle:'Home Is a Feeling',memoryText:'Thank you for every quiet sacrifice, every prayer, and every warm meal waiting when the world got loud.',futureWish:'May 2027 bless our home with lasting health, peace, and joy.',surprise:'No matter how far life takes me, my gratitude belongs to you.',autoSound:false,showReply:true},
+    romantic: {toName:'Kavindi',fromName:'Nilupul',language:'en',theme:'rose',intro:'Out of every timeline, my favorite one still leads to you.',memoryTitle:'Golden Hour Frame',memoryText:'My favorite memory this year is the simplest one: your laugh right before the rain started.',futureWish:'Here is to 2027 — more adventures, softer days, and us.',surprise:'Keep this wish close: you are still my favorite plot twist.',autoSound:false,showReply:true},
+    sinhala: {toName:'අමිල',fromName:'නිලුපුල්',language:'si',theme:'blue',intro:'සාමාන්‍ය දවස් පවා අපූරු මතක බවට පත් කරන ඔබට.',memoryTitle:'අමතක නොවන මොහොත',memoryText:'හිනාව, අභියෝග සහ එකට ගෙවුණු හැම මොහොතක්ම අපේ කතාවේ වටිනාම පිටු බවට පත් වුණා.',futureWish:'2027 ඔබට නිරෝගීකම, සාමය සහ නව ජයග්‍රහණ ගෙන දේවා!',surprise:'දුර කොපමණ වුණත්, හොඳම මතක තවමත් ඉදිරියේ තියෙනවා.',autoSound:false,showReply:true},
+    tamil: {toName:'Arjun',fromName:'Nilupul',language:'ta',theme:'aurora',intro:'உங்களுக்காகவே வடிவமைக்கப்பட்ட ஒரு சிறிய புத்தாண்டு பயணம்.',memoryTitle:'மறக்க முடியாத தருணம்',memoryText:'ஒவ்வொரு சிரிப்பும், ஒவ்வொரு பயணமும் நம் நினைவுகளின் பொக்கிஷமாக மாறியது.',futureWish:'2027 உங்களுக்கு ஆரோக்கியம், அமைதி மற்றும் புதிய வெற்றிகளைத் தரட்டும்!',surprise:'எப்போதும் உங்கள் புன்னகை நிலைத்திருக்கட்டும்.',autoSound:false,showReply:true}
+  };
+
+  let photos = [], photoIdx = 0;
+  let voiceData = null, voiceType = '', voiceURL = null;
+  let musicData = null, musicType = '', musicURL = null;
+  const bgAudio = new Audio(); bgAudio.loop = true;
+  let recorder = null, recChunks = [], step = 0, toastTimer = null;
+
+  // Starfield + burst particles
+  const canvas = $('starCanvas'), ctx = canvas.getContext('2d');
+  let stars = [], bursts = [];
+  function resizeCanvas(){
+    canvas.width = window.innerWidth; canvas.height = window.innerHeight;
+    stars = Array.from({length: Math.min(140, Math.floor(canvas.width / 10))}, () => ({
+      x: Math.random() * canvas.width, y: Math.random() * canvas.height,
+      r: Math.random() * 1.8 + .4, v: Math.random() * .35 + .08, a: Math.random() * .7 + .2
+    }));
+  }
+  function spawnBurst(x = canvas.width / 2, y = canvas.height * .45){
+    const palette = ['#f3cf7a','#6be6ff','#ff7eb6','#64f3c5','#ffffff'];
+    for (let i = 0; i < 65; i++){
+      const ang = Math.random() * Math.PI * 2, spd = Math.random() * 6 + 1.5;
+      bursts.push({x, y, vx: Math.cos(ang)*spd, vy: Math.sin(ang)*spd - 1.5, life: 1, r: Math.random()*4+2, c: palette[i % palette.length]});
+    }
+  }
+  function tickCanvas(){
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (const s of stars){
+      s.y += s.v; if (s.y > canvas.height){ s.y = 0; s.x = Math.random() * canvas.width; }
+      ctx.fillStyle = `rgba(245,247,255,${s.a})`;
+      ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill();
+    }
+    bursts = bursts.filter(p => p.life > .02);
+    for (const p of bursts){
+      p.x += p.vx; p.y += p.vy; p.vy += .12; p.life *= .965;
+      ctx.globalAlpha = Math.max(0, p.life);
+      ctx.fillStyle = p.c;
+      ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    requestAnimationFrame(tickCanvas);
+  }
+  window.addEventListener('resize', resizeCanvas); resizeCanvas(); tickCanvas();
+
+  function toast(msg){
+    clearTimeout(toastTimer);
+    $('toast').textContent = msg;
+    $('toast').classList.add('show');
+    toastTimer = setTimeout(() => $('toast').classList.remove('show'), 2900);
+  }
+  function val(id){ return $(id).type === 'checkbox' ? $(id).checked : $(id).value; }
+  function escapeHTML(s){ return String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+  function safeName(s){ return (s || 'TIMEBRIDGE').replace(/[^a-z0-9-_]/gi, '_').slice(0, 45); }
+  function readFile(file){ return new Promise((res, rej) => { const r = new FileReader(); r.onload = () => res(r.result); r.onerror = rej; r.readAsDataURL(file); }); }
+  function download(blob, name){
+    if (!blob) return toast('Could not generate file.');
+    const a = document.createElement('a'), u = URL.createObjectURL(blob);
+    a.href = u; a.download = name; document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(() => URL.revokeObjectURL(u), 1500);
+  }
+  function todayLocal(){
+    const d = new Date();
+    return `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+  }
+  function applyTheme(){
+    const t = val('theme') || 'gold';
+    document.body.setAttribute('data-theme', t === 'rose' ? 'rose' : t === 'blue' ? 'blue' : t === 'aurora' ? 'aurora' : 'gold');
+  }
+  function getData(){
+    return {
+      app: 'TIMEBRIDGE 2027', version: 2, createdAt: new Date().toISOString(),
+      content: Object.fromEntries(fields.map(k => [k, val(k)])),
+      photos,
+      voice: voiceData ? {data: voiceData, type: voiceType} : null,
+      music: musicData ? {data: musicData, type: musicType} : null
+    };
+  }
+  function refreshMedia(){
+    if (voiceURL){ URL.revokeObjectURL(voiceURL); voiceURL = null; }
+    if (voiceData){
+      $('audioPlayer').src = voiceData;
+      $('audioPlayer').classList.remove('hidden');
+      $('recordStatus').textContent = 'Voice message ready';
+    } else {
+      $('audioPlayer').removeAttribute('src');
+      $('audioPlayer').classList.add('hidden');
+      $('recordStatus').textContent = 'No voice message yet';
+    }
+    if (musicData){
+      bgAudio.src = musicData;
+      $('musicStatus').textContent = 'Background music ready.';
+      $('musicLabel').textContent = '♫ Ambient Music: Loaded';
+      $('toggleMusicBtn').disabled = false;
+    } else {
+      bgAudio.pause(); bgAudio.removeAttribute('src');
+      $('musicStatus').textContent = 'No background track loaded.';
+      $('musicLabel').textContent = '♫ Ambient Music: None loaded';
+      $('toggleMusicBtn').disabled = true;
+      $('toggleMusicBtn').textContent = 'Play Music';
+    }
+  }
+  function applyData(d, msg = 'Greeting loaded.'){
+    if (!d || d.app !== 'TIMEBRIDGE 2027' || !d.content) throw new Error('Invalid TIMEBRIDGE package.');
+    fields.forEach(k => {
+      if (d.content[k] !== undefined){
+        if ($(k).type === 'checkbox') $(k).checked = !!d.content[k];
+        else $(k).value = d.content[k];
+      }
+    });
+    photos = Array.isArray(d.photos) ? d.photos.slice(0, 10) : [];
+    photoIdx = 0;
+    voiceData = d.voice?.data || null; voiceType = d.voice?.type || '';
+    musicData = d.music?.data || null; musicType = d.music?.type || '';
+    applyTheme(); refreshMedia(); renderPhotos(); renderStep();
+    if (msg) toast(msg);
+  }
+  function renderPhotos(){
+    $('photoList').innerHTML = '';
+    photos.forEach((p, i) => {
+      const box = document.createElement('div'); box.className = 'photo';
+      const img = document.createElement('img'); img.src = p.data; img.alt = `Memory ${i + 1}`;
+      const btn = document.createElement('button'); btn.type = 'button'; btn.textContent = '×'; btn.title = 'Remove photo';
+      btn.onclick = () => { photos.splice(i, 1); photoIdx = Math.min(photoIdx, Math.max(0, photos.length - 1)); renderPhotos(); renderStep(); };
+      box.append(img, btn); $('photoList').append(box);
+    });
+  }
+  function validate(){
+    if (!$('toName').value.trim() || !$('fromName').value.trim()){
+      toast('Please enter both recipient and sender names.');
+      $('toName').focus(); return false;
+    }
+    return true;
+  }
+
+  function renderStep(){
+    applyTheme();
+    const lang = val('language'), t = I18N[lang] || I18N.en;
+    const to = val('toName').trim() || 'Someone Special';
+    const from = val('fromName').trim() || 'Someone';
+    let title = '', body = '', extra = '', photoHtml = '';
+
+    if (step === 0){ title = 'TIMEBRIDGE 2027'; body = val('intro') || t.welcome; extra = `A curated journey for ${to}`; }
+    else if (step === 1){
+      title = t.memory; body = val('memoryText') || 'Some moments quietly become our favorite story.';
+      extra = val('memoryTitle') || '2026 · A moment worth keeping';
+      if (photos.length){
+        photoIdx = ((photoIdx % photos.length) + photos.length) % photos.length;
+        photoHtml = `<img class="preview-photo" src="${photos[photoIdx].data}" alt="Memory ${photoIdx+1}">` +
+          (photos.length > 1 ? `<div class="photo-nav"><button type="button" class="btn small" id="prevPhoto">‹</button><span class="hint">${photoIdx+1} / ${photos.length}</span><button type="button" class="btn small" id="nextPhoto">›</button></div>` : '');
+      }
+    }
+    else if (step === 2){ title = t.future; body = val('futureWish') || 'May 2027 bring you clarity, courage, and bright beginnings.'; extra = '2027 · A new chapter begins'; }
+    else if (step === 3){
+      title = t.surprise; body = val('surprise') || 'You make the world warmer just by being in it.';
+      extra = `Sealed with care by ${from}`;
+      if (voiceData) photoHtml = `<audio controls src="${voiceData}" style="width:min(380px,90%);margin:10px 0"></audio>`;
+    }
+    else if (step === 4){ title = t.nyTitle; body = `${to}, may your 2027 shine with health, peace, and unforgettable milestones.`; extra = '✦ 2027 ✦'; }
+    else { title = t.reply; body = val('showReply') ? 'Your turn to send a wish back in the Sharing section below.' : 'Keep this moment close to your heart.'; extra = 'ONE WISH · ONE MEMORY · ONE FUTURE'; }
+
+    $('previewScreen').innerHTML = `
+      <div class="kicker">${CHAPTERS[step]}</div>
+      <div class="pname">${escapeHTML(to)}</div>
+      <h2>${escapeHTML(title)}</h2>
+      ${photoHtml}
+      <p>${escapeHTML(body)}</p>
+      <div class="pname">${escapeHTML(extra)}</div>
+      <div style="margin-top:18px;color:#9aa9c9;font-size:12px;letter-spacing:.18em">FROM ${escapeHTML(from.toUpperCase())}</div>
+    `;
+    if ($('prevPhoto')) $('prevPhoto').onclick = () => { photoIdx--; renderStep(); };
+    if ($('nextPhoto')) $('nextPhoto').onclick = () => { photoIdx++; renderStep(); };
+
+    $('progress').innerHTML = CHAPTERS.map((_, i) => `<span class="dot${i === step ? ' active' : ''}"></span>`).join('');
+    $('prevStep').disabled = step === 0;
+    $('nextStep').textContent = step === 5 ? 'Replay ↻' : (step === 4 ? 'Wish Back →' : 'Continue →');
+  }
+
+  // Controls
+  $('goStudioBtn').onclick = () => $('studio').scrollIntoView({behavior:'smooth'});
+  $('goPreviewBtn').onclick = () => $('experience').scrollIntoView({behavior:'smooth'});
+  $('confettiBtn').onclick = () => spawnBurst();
+  $('toggleMusicBtn').onclick = async () => {
+    if (!musicData) return;
+    if (bgAudio.paused){
+      try { await bgAudio.play(); $('toggleMusicBtn').textContent = 'Pause Music'; }
+      catch { toast('Tap again to allow audio playback.'); }
+    } else { bgAudio.pause(); $('toggleMusicBtn').textContent = 'Play Music'; }
+  };
+
+  document.querySelectorAll('[data-sample]').forEach(btn => {
+    btn.onclick = () => {
+      const s = SAMPLES[btn.dataset.sample];
+      if (!s) return;
+      applyData({app:'TIMEBRIDGE 2027', content:s, photos:[]}, `Loaded ${btn.textContent.trim()}.`);
+    };
+  });
+
+  $('photos').addEventListener('change', async e => {
+    const files = [...e.target.files].slice(0, 10 - photos.length);
+    for (const f of files){
+      if (!f.type.startsWith('image/')) continue;
+      if (f.size > 8 * 1024 * 1024){ toast('Each photo must be under 8 MB.'); continue; }
+      photos.push({name: f.name, type: f.type, data: await readFile(f)});
+    }
+    renderPhotos(); renderStep(); e.target.value = '';
+  });
+  $('audioFile').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    if (f.size > 15 * 1024 * 1024){ toast('Audio must be under 15 MB.'); return; }
+    voiceData = await readFile(f); voiceType = f.type; refreshMedia(); renderStep();
+  });
+  $('musicFile').addEventListener('change', async e => {
+    const f = e.target.files[0]; if (!f) return;
+    if (f.size > 15 * 1024 * 1024){ toast('Music must be under 15 MB.'); return; }
+    musicData = await readFile(f); musicType = f.type; refreshMedia(); toast('Background music loaded.');
+  });
+
+  $('recordBtn').onclick = async () => {
+    if (!navigator.mediaDevices?.getUserMedia || !window.MediaRecorder) return toast('Voice recording is not supported here.');
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({audio:true});
+      recChunks = []; recorder = new MediaRecorder(stream);
+      recorder.ondataavailable = e => { if (e.data.size) recChunks.push(e.data); };
+      recorder.onstop = async () => {
+        const blob = new Blob(recChunks, {type: recorder.mimeType || 'audio/webm'});
+        voiceData = await readFile(blob); voiceType = blob.type;
+        stream.getTracks().forEach(t => t.stop());
+        refreshMedia(); renderStep();
+      };
+      recorder.start(); $('recordBtn').disabled = true; $('stopBtn').disabled = false;
+      $('recordStatus').textContent = 'Recording…';
+    } catch { toast('Microphone permission was denied.'); }
+  };
+  $('stopBtn').onclick = () => {
+    if (recorder && recorder.state !== 'inactive'){ recorder.stop(); $('recordBtn').disabled = false; $('stopBtn').disabled = true; }
+  };
+
+  $('previewBtn').onclick = () => {
+    if (!validate()) return;
+    step = 0; renderStep(); $('experience').scrollIntoView({behavior:'smooth'});
+    if (val('autoSound') && musicData) bgAudio.play().then(() => $('toggleMusicBtn').textContent = 'Pause Music').catch(() => {});
+  };
+  $('nextStep').onclick = () => { step = step === 5 ? 0 : step + 1; renderStep(); if (step === 4) spawnBurst(); };
+  $('prevStep').onclick = () => { step = Math.max(0, step - 1); renderStep(); };
+
+  $('saveBtn').onclick = () => {
+    try { localStorage.setItem('timebridge2027_v2', JSON.stringify(getData())); toast('Saved locally on this device.'); }
+    catch { toast('Storage limit reached — export a JSON package instead.'); }
+  };
+  $('exportBtn').onclick = () => {
+    if (!validate()) return;
+    download(new Blob([JSON.stringify(getData())], {type:'application/json'}), `TIMEBRIDGE-2027-${safeName(val('toName'))}.json`);
+    toast('Greeting package exported.');
+  };
+  $('importFile').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try { applyData(JSON.parse(await f.text()), 'Greeting package imported.'); $('studio').scrollIntoView({behavior:'smooth'}); }
+    catch (err){ toast('Import failed: ' + err.message); }
+    e.target.value = '';
+  };
+
+  $('replyExportBtn').onclick = () => {
+    if (!$('replyText').value.trim()) return toast('Write a wish back first.');
+    download(new Blob([JSON.stringify({app:'TIMEBRIDGE 2027 REPLY', to:val('fromName'), from:val('toName'), reply:$('replyText').value, createdAt:new Date().toISOString()})], {type:'application/json'}), 'TIMEBRIDGE-WISH-BACK.json');
+    toast('Wish Back exported.');
+  };
+  $('replyImportFile').onchange = async e => {
+    const f = e.target.files[0]; if (!f) return;
+    try {
+      const d = JSON.parse(await f.text());
+      if (d.app !== 'TIMEBRIDGE 2027 REPLY' || typeof d.reply !== 'string') throw new Error('Invalid reply file.');
+      $('replyText').value = d.reply;
+      toast(`Wish Back imported${d.from ? ' from ' + d.from : ''}.`);
+    } catch (err){ toast('Reply import failed: ' + err.message); }
+    e.target.value = '';
+  };
+
+  $('whatsappBtn').onclick = () => {
+    const url = location.protocol.startsWith('http') ? location.href.split('#')[0] : '';
+    const msg = `✦ TIMEBRIDGE 2027 ✦\nA New Year experience for ${val('toName') || 'you'}.\nOne Wish · One Memory · One Future${url ? '\n' + url : ''}`;
+    window.open('https://wa.me/?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+  };
+  $('shareBtn').onclick = async () => {
+    const url = location.href.split('#')[0];
+    if (navigator.share){
+      try { await navigator.share({title:'TIMEBRIDGE 2027', text:`One Wish · One Memory · One Future for ${val('toName') || 'you'}`, url}); }
+      catch {}
+    } else {
+      try { await navigator.clipboard.writeText(url); toast('Link copied to clipboard.'); }
+      catch { toast('Copy the URL from your address bar.'); }
+    }
+  };
+
+  $('posterBtn').onclick = () => {
+    if (!validate()) return;
+    const c = document.createElement('canvas'); c.width = 1080; c.height = 1350;
+    const x = c.getContext('2d');
+    const theme = val('theme');
+    const g = x.createRadialGradient(540, 420, 30, 540, 680, 920);
+    g.addColorStop(0, theme === 'blue' ? '#1c5d8a' : theme === 'rose' ? '#7a295d' : theme === 'aurora' ? '#14695c' : '#5e451e');
+    g.addColorStop(1, '#060915');
+    x.fillStyle = g; x.fillRect(0, 0, 1080, 1350);
+
+    for (let i = 0; i < 180; i++){
+      x.fillStyle = `rgba(255,244,210,${Math.random()*.75+.15})`;
+      x.beginPath(); x.arc(Math.random()*1080, Math.random()*1350, Math.random()*2.4+.6, 0, Math.PI*2); x.fill();
+    }
+    x.textAlign = 'center';
+    x.fillStyle = '#9ce9ff'; x.font = '700 26px "Plus Jakarta Sans",Arial,sans-serif';
+    x.fillText('A NEW YEAR DIGITAL EXPERIENCE', 540, 170);
+    x.fillStyle = '#fff3cf'; x.font = '700 112px "Cormorant Garamond",Georgia,serif';
+    x.fillText('TIMEBRIDGE', 540, 330);
+    x.fillStyle = '#f3cf7a'; x.font = '800 120px "Plus Jakarta Sans",Arial,sans-serif';
+    x.fillText('2027', 540, 470);
+    x.strokeStyle = 'rgba(255,255,255,.35)'; x.lineWidth = 3;
+    x.beginPath(); x.arc(540, 675, 110, 0, Math.PI*2); x.stroke();
+    x.fillStyle = '#fff'; x.font = 'italic 76px "Cormorant Garamond",Georgia,serif';
+    x.fillText('✦', 540, 702);
+    x.fillStyle = '#f8f6f0'; x.font = '700 46px "Plus Jakarta Sans",Arial,sans-serif';
+    x.fillText(`For ${val('toName')}`, 540, 895);
+    x.fillStyle = '#dce5f8'; x.font = '400 32px "Plus Jakarta Sans",Arial,sans-serif';
+    wrapCanvasText(x, val('futureWish') || 'May 2027 shine with joy and new beginnings.', 540, 975, 860, 48);
+    x.fillStyle = '#f3cf7a'; x.font = '600 28px "Plus Jakarta Sans",Arial,sans-serif';
+    x.fillText(`With love, ${val('fromName')}`, 540, 1210);
+    x.fillStyle = '#8fa0c4'; x.font = '600 18px "Plus Jakarta Sans",Arial,sans-serif';
+    x.fillText('ONE WISH · ONE MEMORY · ONE FUTURE', 540, 1280);
+    c.toBlob(b => download(b, `TIMEBRIDGE-2027-${safeName(val('toName'))}.png`), 'image/png');
+  };
+  function wrapCanvasText(ctx, text, x, y, maxW, lh){
+    const lines = String(text).split(/\r?\n/);
+    let curY = y;
+    for (const raw of lines){
+      const words = raw.split(/\s+/).filter(Boolean);
+      let line = '';
+      for (const w of words){
+        const test = line ? `${line} ${w}` : w;
+        if (ctx.measureText(test).width > maxW && line){ ctx.fillText(line, x, curY); line = w; curY += lh; }
+        else line = test;
+      }
+      ctx.fillText(line, x, curY); curY += lh;
+    }
+  }
+
+  $('videoBtn').onclick = () => {
+    if (!validate()) return;
+    if (!HTMLCanvasElement.prototype.captureStream || !window.MediaRecorder) return toast('Video recording is not supported in this browser.');
+    const c = document.createElement('canvas'); c.width = 1280; c.height = 720;
+    const gctx = c.getContext('2d'), stream = c.captureStream(30);
+    const chunks = [];
+    let mr;
+    try {
+      const mime = MediaRecorder.isTypeSupported('video/webm;codecs=vp9') ? 'video/webm;codecs=vp9' : 'video/webm';
+      mr = new MediaRecorder(stream, {mimeType: mime});
+    } catch { return toast('Unable to start video recorder.'); }
+    mr.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+    mr.onstop = () => {
+      download(new Blob(chunks, {type: mr.mimeType || 'video/webm'}), `TIMEBRIDGE-2027-${safeName(val('toName'))}.webm`);
+      stream.getTracks().forEach(t => t.stop());
+      $('videoBtn').disabled = false; $('videoBtn').textContent = 'Record Greeting Video (WebM)';
+      toast('Greeting video exported.');
+    };
+    mr.start(); $('videoBtn').disabled = true; $('videoBtn').textContent = 'Recording…';
+    const scenes = [
+      ['TIMEBRIDGE 2027', `For ${val('toName')}`],
+      ['THE MEMORY DOOR', val('memoryTitle') || 'A moment worth keeping'],
+      ['THE FUTURE DOOR', val('futureWish') || 'May 2027 bring new light'],
+      ['SURPRISE', val('surprise') || `From ${val('fromName')}`],
+      ['HAPPY NEW YEAR', 'ONE WISH · ONE MEMORY · ONE FUTURE']
+    ];
+    const start = performance.now(), duration = 12500;
+    const frame = now => {
+      const elapsed = now - start;
+      const idx = Math.min(scenes.length - 1, Math.floor(elapsed / 2500));
+      const local = (elapsed % 2500) / 2500;
+      const grad = gctx.createRadialGradient(640, 320, 20, 640, 360, 780);
+      grad.addColorStop(0, '#1f3b6e'); grad.addColorStop(1, '#060915');
+      gctx.fillStyle = grad; gctx.fillRect(0, 0, 1280, 720);
+      gctx.textAlign = 'center';
+      gctx.globalAlpha = Math.min(1, local * 4, (1 - local) * 4 + .25);
+      gctx.fillStyle = '#f3cf7a'; gctx.font = '700 68px "Cormorant Garamond",Georgia,serif';
+      gctx.fillText(scenes[idx][0], 640, 310);
+      gctx.fillStyle = '#f4f7ff'; gctx.font = '500 32px "Plus Jakarta Sans",Arial,sans-serif';
+      gctx.fillText(String(scenes[idx][1]).slice(0, 72), 640, 395);
+      gctx.globalAlpha = 1;
+      if (elapsed < duration) requestAnimationFrame(frame);
+      else mr.stop();
+    };
+    requestAnimationFrame(frame);
+  };
+
+  $('capsuleBtn').onclick = () => {
+    if (!validate()) return;
+    const unlock = $('capsuleDate').value || '2028-01-01';
+    const cap = {unlock, savedAt: new Date().toISOString(), message: val('futureWish') || val('surprise') || 'A wish for tomorrow.', from: val('fromName'), to: val('toName')};
+    try {
+      localStorage.setItem('timebridgeCapsule_v2', JSON.stringify(cap));
+      $('capsuleStatus').textContent = `Sealed until ${unlock}.`;
+      toast('Time Capsule sealed locally.');
+    } catch { toast('Could not seal capsule.'); }
+  };
+  $('openCapsuleBtn').onclick = () => {
+    try {
+      const cap = JSON.parse(localStorage.getItem('timebridgeCapsule_v2') || 'null');
+      if (!cap) return ($('capsuleStatus').textContent = 'No capsule sealed yet.');
+      if (todayLocal() < cap.unlock){
+        $('capsuleStatus').textContent = `Still sealed until ${cap.unlock}.`;
+        toast('Time Capsule is still locked.');
+      } else {
+        $('capsuleStatus').textContent = `Unlocked (${cap.unlock}).`;
+        showModal('Unlocked Time Capsule', `${cap.message}\n\nFrom ${cap.from} to ${cap.to}`);
+      }
+    } catch { toast('Unable to check capsule.'); }
+  };
+
+  function showModal(title, text){ $('modalTitle').textContent = title; $('modalText').textContent = text; $('modal').classList.remove('hidden'); }
+  $('aboutBtn').onclick = () => showModal('About TIMEBRIDGE 2027', 'A standalone, zero-backend New Year greeting studio with aurora visuals, multilingual samples, photo gallery cycling, audio playback, poster/video export, and local time capsule locking.\n\nCreated by Nilupul Sandaruwan.');
+  $('closeModal').onclick = () => $('modal').classList.add('hidden');
+  $('modal').onclick = e => { if (e.target === $('modal')) $('modal').classList.add('hidden'); };
+
+  $('clearBtn').onclick = () => {
+    if (!confirm('Clear all creator fields and media?')) return;
+    fields.forEach(k => { if ($(k).type === 'checkbox') $(k).checked = k === 'showReply'; else if (k === 'theme') $(k).value = 'gold'; else if (k === 'language') $(k).value = 'en'; else $(k).value = ''; });
+    photos = []; photoIdx = 0; voiceData = null; musicData = null;
+    applyTheme(); refreshMedia(); renderPhotos(); renderStep(); toast('Form cleared.');
+  };
+  $('resetBtn').onclick = () => $('clearBtn').click();
+  $('loadDemoBtn').onclick = () => {
+    applyData({app:'TIMEBRIDGE 2027', content:SAMPLES.friend, photos:[]}, 'Demo greeting loaded.');
+    $('experience').scrollIntoView({behavior:'smooth'});
+  };
+
+  fields.forEach(k => $(k).addEventListener('input', renderStep));
+  try {
+    const saved = JSON.parse(localStorage.getItem('timebridge2027_v2') || 'null');
+    if (saved) applyData(saved, '');
+    else applyData({app:'TIMEBRIDGE 2027', content:SAMPLES.friend, photos:[]}, '');
+  } catch { renderPhotos(); renderStep(); }
+  try {
+    const cap = JSON.parse(localStorage.getItem('timebridgeCapsule_v2') || 'null');
+    if (cap) $('capsuleStatus').textContent = `Sealed until ${cap.unlock}.`;
+  } catch {}
 })();
 </script>
 </body>
